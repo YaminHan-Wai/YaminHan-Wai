@@ -53,8 +53,8 @@
 ## 📫 Contact Me
 
 <p align="center">
-  <a href="mailto:yaminh823@gmail.com">
-    <img src="https://img.shields.io/badge/Email-C084FC?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=yaminh823@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-C084FC?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
