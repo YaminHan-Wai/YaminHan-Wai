@@ -5,7 +5,7 @@
 </h1>
 
 <h3 align="center">
-  ✨ Third Year IT Student | Aspiring Software Developer ✨
+  ✨ Fourth Year IT Student | Aspiring Software Developer ✨
 </h3>
 
 <p align="center">
