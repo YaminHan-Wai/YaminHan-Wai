@@ -16,7 +16,7 @@
 
 ## 🌷 About Me
 
-- 🎓 Third Year IT Student
+- 🎓 Fourth Year IT Student
 - 💻 Aspiring Software Developer
 - 🌱 Currently learning Python & Web Development
 - 🎨 Interested in creating beautiful websites
